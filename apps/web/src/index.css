@@ -1,0 +1,322 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* ===========================
+   SHADCN THEME TOKENS
+   =========================== */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+
+  /* Brand */
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+
+  /* Font */
+  --font-sans: 'Cairo', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ===========================
+   LIGHT THEME
+   =========================== */
+:root {
+  --radius: 0.625rem;
+
+  /* Brand colors */
+  --brand: #f5c518;
+  --brand-dark: #1d1d1d;
+
+  /* shadcn neutral palette — mapped to brand */
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.83 0.17 89); /* #f5c518 */
+  --primary-foreground: oklch(0.145 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.83 0.17 89); /* brand */
+}
+
+/* ===========================
+   DARK THEME
+   =========================== */
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.83 0.17 89);
+  --primary-foreground: oklch(0.145 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.83 0.17 89);
+}
+
+/* ===========================
+   BASE
+   =========================== */
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    direction: rtl;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased m-0;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 700;
+    line-height: 1.35;
+    color: #1a1a1a;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.25s ease;
+  }
+
+  a:hover {
+    color: var(--brand);
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--brand);
+  }
+
+  /* Selection */
+  ::selection {
+    background: var(--brand);
+    color: #000;
+  }
+}
+
+/* ===========================
+   CAROUSEL (built by JS)
+   =========================== */
+.news-carousel {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* Track takes the full first row */
+.news-carousel-track {
+  flex: 0 0 100%;
+  order: 1;
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.news-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.news-carousel-item {
+  flex: 0 0 calc(85% - 0px);
+  scroll-snap-align: start;
+  min-width: 0;
+}
+
+@media (min-width: 600px) {
+  .news-carousel[data-carousel='3'] .news-carousel-item,
+  .news-carousel[data-carousel='4'] .news-carousel-item {
+    flex-basis: calc(50% - 8px);
+  }
+}
+
+@media (min-width: 1000px) {
+  .news-carousel[data-carousel='3'] .news-carousel-item {
+    flex-basis: calc(33.333% - 10.667px);
+  }
+  .news-carousel[data-carousel='4'] .news-carousel-item {
+    flex-basis: calc(25% - 12px);
+  }
+}
+
+/* Buttons appear below the track, grouped at the start (RTL: right side) */
+.news-carousel-prev {
+  order: 2;
+  margin-top: 12px;
+  margin-inline-start: auto;
+}
+
+.news-carousel-next {
+  order: 3;
+  margin-top: 12px;
+  margin-inline-start: 6px;
+}
+
+.news-carousel-prev,
+.news-carousel-next {
+  color: #424040;
+  font-size: 14px;
+  padding: 6px 14px;
+  background: #d6d6d6;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.news-carousel-prev:hover,
+.news-carousel-next:hover {
+  background: #424040;
+  color: #fff;
+}
+
+.news-carousel-prev:disabled,
+.news-carousel-next:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+#slider1 .news-carousel-prev,
+#slider1 .news-carousel-next,
+#slider2 .news-carousel-prev,
+#slider2 .news-carousel-next {
+  display: none;
+}
+
+/* ===========================
+   ANIMATIONS (triggered by JS)
+   =========================== */
+.animated-fast {
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    visibility: hidden;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+.animate-box:not(.fadeInUp) {
+  opacity: 0;
+}
+
+@keyframes swing1 {
+  15% {
+    transform: translateX(5px);
+  }
+  30% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(3px);
+  }
+  65% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(2px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* ===========================
+   NAV DROPDOWN ANIMATION
+   =========================== */
+@keyframes dropIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

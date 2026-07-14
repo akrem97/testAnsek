@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "home": "Home",
+    "blog": "Blog",
+    "podcast": "Podcast",
+    "article": "Article",
+    "contact": "Contact"
+  },
+
+  "header": {
+    "date": "Friday, January 5, 2018",
+    "trendingBadge": "Trending",
+    "breakingNews": "Instagram launches its new black-and-white design on its app",
+    "languages": {
+      "ar": "Arabic",
+      "en": "English",
+      "fr": "French",
+      "de": "German"
+    }
+  },
+
+  "footer": {
+    "about": {
+      "title": "About Us",
+      "description": "We are a leading news platform dedicated to delivering the latest news and diverse reports from across the Arab world and beyond, with an objective and professional approach that meets the needs of the modern reader."
+    },
+    "categories": {
+      "title": "Categories",
+      "items": ["Business", "Entertainment", "Environment", "Health", "Lifestyle", "Politics", "Technology", "World"]
+    },
+    "mostViewed": {
+      "title": "Most Viewed",
+      "posts": [
+        { "date": "December 31, 2016", "title": "Failure is a better teacher than success; it makes you more humble" },
+        { "date": "December 31, 2016", "title": "Failure is a better teacher than success; it makes you more humble" },
+        { "date": "December 31, 2016", "title": "Failure is a better teacher than success; it makes you more humble" }
+      ]
+    },
+    "gallery": {
+      "title": "Latest Posts"
+    },
+    "newsletter": {
+      "title": "Subscribe to Our Newsletter",
+      "subtitle": "Get the latest news delivered straight to your inbox",
+      "placeholder": "Enter your email...",
+      "button": "Subscribe"
+    },
+    "copyright": "© Copyright 2018, All Rights Reserved."
+  },
+
+  "contact": {
+    "heroTitle": "Contact Us",
+    "details": [
+      { "icon": "fa-phone", "label": "Call Us", "value": "+1 800 559 658" },
+      { "icon": "fa-envelope", "label": "Have Questions?", "value": "News@example.com" },
+      { "icon": "fa-map-marker", "label": "Address", "value": "123 Main Street, United States" }
+    ],
+    "form": {
+      "title": "Send Us a Message",
+      "subtitle": "We are happy to answer your inquiries as soon as possible",
+      "fields": {
+        "name": { "label": "Name", "placeholder": "Enter your name" },
+        "email": { "label": "Email", "placeholder": "example@mail.com" },
+        "subject": { "label": "Subject", "placeholder": "Message subject" },
+        "message": { "label": "Message", "placeholder": "Write your message here..." }
+      },
+      "submit": "Send Message",
+      "success": "Your message was sent successfully! We'll get back to you soon."
+    }
+  },
+
+  "sections": {
+    "trending": "Trending",
+    "news": "News",
+    "videoNews": "Video News",
+    "popular": "Most Popular",
+    "tags": "Tags",
+    "emptyArticles": "No articles found in this category"
+  },
+
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email address"
+  },
+
+  "pagination": {
+    "prev": "Previous",
+    "next": "Next"
+  },
+
+  "common": {
+    "siteName": "Ansaq",
+    "readMore": "Read More",
+    "reports": "Reports",
+    "by": "By:",
+    "toggleNav": "Open menu",
+    "authorPhoto": "Author photo",
+    "map": "Map"
+  },
+
+  "tags": ["Business", "Technology", "Sports", "Art", "Lifestyle", "Misc", "Photography", "Lifestyle", "Art", "Education", "Society", "Misc"],
+
+  "articles": [
+    {
+      "image": "/images/nathan-mcbride-229637.jpg",
+      "title": "The future of AI and its impact on the job market in the Arab region.",
+      "author": "Ahmed Al-Saeed",
+      "date": "April 18, 2016",
+      "excerpt": "The world is undergoing radical shifts in technology, as artificial intelligence is entering every sector and reshaping the job market like never before.",
+      "bullets": []
+    },
+    {
+      "image": "/images/ryan-moreno-98837.jpg",
+      "title": "The future of AI and its impact on the job market in the Arab region.",
+      "author": "Ahmed Al-Saeed",
+      "date": "April 18, 2016",
+      "excerpt": "The world is undergoing radical shifts in technology, as artificial intelligence is entering every sector and reshaping the job market.",
+      "bullets": [
+        "Why 2017 might be the worst year ever for the gaming industry",
+        "Ghost Racer wants to be the most ambitious racing game",
+        "The new Nintendo Wii launches with a renewed strategy",
+        "You and your kids can enjoy this new gaming console"
+      ]
+    },
+    {
+      "image": "/images/photo-1449157291145-7efd050a4d0e-578x362.jpg",
+      "title": "The future of AI and its impact on the job market in the Arab region.",
+      "author": "Ahmed Al-Saeed",
+      "date": "April 18, 2016",
+      "excerpt": "The world is undergoing radical shifts in technology and reshaping the job market.",
+      "bullets": []
+    },
+    {
+      "image": "/images/office-768x512.jpg",
+      "title": "The future of AI and its impact on the job market in the Arab region.",
+      "author": "Ahmed Al-Saeed",
+      "date": "April 18, 2016",
+      "excerpt": "The world is undergoing radical shifts in technology, as artificial intelligence is entering every sector and reshaping the job market like never before.",
+      "bullets": []
+    }
+  ],
+
+  "popularPosts": [
+    { "image": "/images/download (1).jpg", "title": "Top tech news of the week in the world of technology.", "date": "April 18, 2016" },
+    { "image": "/images/allef-vinicius-108153.jpg", "title": "How social media affects our daily lives.", "date": "April 18, 2016" },
+    { "image": "/images/download (2).jpg", "title": "Top tech news of the week in the world of technology.", "date": "April 18, 2016" },
+    { "image": "/images/seth-doyle-133175.jpg", "title": "Top tech news of the week in the world of technology.", "date": "April 18, 2016" }
+  ],
+
+  "trendingSlides": [
+    { "image": "/images/allef-vinicius-108153.jpg", "title": "Here's a new way to take better photos on Instagram", "author": "Walid Johnson", "date": "March 7, 2017" },
+    { "image": "/images/abigail-keenan-65477.jpg", "title": "Here's a new way to take better photos on Instagram", "author": "Walid Johnson", "date": "March 7, 2017" },
+    { "image": "/images/ryan-moreno-98837.jpg", "title": "Here's a new way to take better photos on Instagram", "author": "Walid Johnson", "date": "March 7, 2017" },
+    { "image": "/images/science-578x362.jpg", "title": "Here's a new way to take better photos on Instagram", "author": "Walid Johnson", "date": "March 7, 2017" },
+    { "image": "/images/nick-karvounis-78711.jpg", "title": "Here's a new way to take better photos on Instagram", "author": "Walid Johnson", "date": "March 7, 2017" }
+  ],
+
+  "newsCarouselSlides": [
+    { "image": "/images/39-324x235.jpg", "title": "Top 10 computer headphones on the market this year", "date": "October 16, 2017" },
+    { "image": "/images/joe-gardner-75333.jpg", "title": "Top 10 computer headphones on the market this year", "date": "October 16, 2017" },
+    { "image": "/images/ryan-moreno-98837.jpg", "title": "Top 10 computer headphones on the market this year", "date": "October 16, 2017" },
+    { "image": "/images/seth-doyle-133175.jpg", "title": "Top 10 computer headphones on the market this year", "date": "October 16, 2017" }
+  ],
+
+  "videoSlides": [
+    { "iframeId": "video",   "thumb": "/images/ariel-lustre-208615.jpg", "title": "Top 10 funniest YouTube videos",                    "date": "October 16, 2017" },
+    { "iframeId": "video_2", "thumb": "/images/39-324x235.jpg",          "title": "Top 10 embedded YouTube videos this month",         "date": "October 16, 2017" },
+    { "iframeId": "video_3", "thumb": "/images/joe-gardner-75333.jpg",   "title": "Top 10 computer headphones on the market this year", "date": "October 16, 2017" },
+    { "iframeId": "video_4", "thumb": "/images/vil-son-35490.jpg",       "title": "Top 10 computer headphones on the market this year", "date": "October 16, 2017" }
+  ],
+
+  "hero": {
+    "featured": {
+      "image": "/images/nick-karvounis-78711.jpg",
+      "date": "December 31, 2017",
+      "title": "In the end, talk is more than action"
+    },
+    "secondary": [
+      { "image": "/images/science-578x362.jpg",     "date": "October 28, 2017", "title": "In the end, talk is more than action" },
+      { "image": "/images/joe-gardner-75333.jpg",   "date": "October 28, 2017", "title": "In the end..." },
+      { "image": "/images/ryan-moreno-98837.jpg",   "date": "October 28, 2017", "title": "In the end, talk is more than action" },
+      { "image": "/images/10-1-1-875x500.jpg",      "date": "October 28, 2017", "title": "In the end, talk..." }
+    ]
+  },
+
+  "single": {
+    "category": "Reports",
+    "date": "January 1, 2018",
+    "author": "By: Site Editor",
+    "title": "How to Write Interesting Articles",
+    "paragraphs": [
+      "Good writing is not an innate talent but a skill honed through practice and continuous learning. If you want to write articles that captivate readers and stay in their memory, you must first understand your audience and know what they search for and care about.",
+      "Always start with a clear and specific idea, then develop it in a smooth and engaging style. Do not hesitate to use vivid examples and real stories to bring concepts closer to the reader's mind and make the content more lively and impactful.",
+      "Remember that writing is an ongoing journey of learning and development. Do not despair over mistakes; treat them as lessons that push you forward. With time and regular practice, you will find your pen outpacing your thoughts."
+    ],
+    "callout": {
+      "title": "Tips for Professional Writing",
+      "text": "A successful writer reads a lot before writing. Diverse reading enriches your vocabulary and gives you new insights that make your writing stand out."
+    },
+    "tips": [
+      "Take care of the headline — it is the first thing the reader sees and the last thing you write.",
+      "Use short paragraphs to make reading and comprehension easier.",
+      "Review your article several times before publishing to ensure quality.",
+      "Always strive to deliver real value to the reader in everything you write."
+    ]
+  }
+}

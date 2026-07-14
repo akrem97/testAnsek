@@ -1,0 +1,3 @@
+pnpm --filter web exec lint-staged
+pnpm --filter admin exec lint-staged
+pnpm --filter ansek exec lint-staged
